@@ -1,1 +1,0 @@
-MsgBox "Happy New Year! By Artsoft", 64, "Happy New Year!"
